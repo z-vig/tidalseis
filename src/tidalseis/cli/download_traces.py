@@ -2,13 +2,13 @@ from pathlib import Path
 
 import click
 
-from tidalseis.types import TidalLocality, tidal_localities
 import tidalseis.data.network_catalog as cat
-from tidalseis.retrieval.inventory import get_iris_inventory, get_channel_info
+from tidalseis.retrieval.inventory import get_channel_info, get_iris_inventory
 from tidalseis.retrieval.traces import (
     get_trace_models,
     save_stationtraces_model,
 )
+from tidalseis.types import TidalLocality, tidal_localities
 
 
 def _get_network(network: TidalLocality) -> cat.SingleChannelNetworkConfig:

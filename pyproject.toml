@@ -27,10 +27,10 @@ requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [project.scripts]
-download_network = "tidalseis.scripts.download_traces:main"
-create_streams = "tidalseis.scripts.create_streams:main"
-catalog = "tidalseis.scripts.create_catalog:main"
-plot_tide_events = "tidalseis.scripts.plot_tidal_events:main"
+download_network = "tidalseis.cli.download_traces:main"
+create_streams = "tidalseis.cli.create_streams:main"
+catalog = "tidalseis.cli.create_catalog:main"
+plot_tide_events = "tidalseis.cli.plot_tidal_events:main"
 
 [tool.hatch.build]
 include = [

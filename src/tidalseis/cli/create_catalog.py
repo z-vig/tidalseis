@@ -2,12 +2,12 @@ from pathlib import Path
 
 import click
 
-from tidalseis.catalog.triggering import TriggeringConfig
 from tidalseis.catalog.create import (
-    get_stream_filepaths,
     create_coincidence_catalog,
+    get_stream_filepaths,
 )
-from tidalseis.catalog.models import EventData, CatalogModel
+from tidalseis.catalog.models import CatalogModel, EventData
+from tidalseis.catalog.triggering import TriggeringConfig
 from tidalseis.types import TriggerType, trigger_types
 
 

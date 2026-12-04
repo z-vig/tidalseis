@@ -2,14 +2,14 @@ from pathlib import Path
 
 import click
 
-from tidalseis.catalog.preprocess import PreprocessingConfig
-from tidalseis.catalog.bundle_streams import bundle_network
 import tidalseis.data.network_catalog as cat
+from tidalseis.catalog.bundle_streams import bundle_network
+from tidalseis.catalog.preprocess import PreprocessingConfig
 from tidalseis.types import (
-    filter_types,
     FilterType,
-    tidal_localities,
     TidalLocality,
+    filter_types,
+    tidal_localities,
 )
 
 
